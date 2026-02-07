@@ -1,0 +1,16 @@
+.hero{
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                url("https://picsum.photos/1200/800?romance");
+    background-size: cover;
+    background-position: center;
+}
+
+.timeline{
+    border-left: 3px solid #0d6efd;
+    padding-left: 20px;
+}
+
+.timeline-item{
+    margin-bottom: 30px;
+}
